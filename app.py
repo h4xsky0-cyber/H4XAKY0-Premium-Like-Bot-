@@ -21,7 +21,7 @@ import urllib3
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # ============ CONFIG ==============
-API_KEY        = "VTX"
+API_KEY        = "H4XSKY0"
 JWT_API_URL    = "https://all-in-one-jwt.vercel.app/token"
 
 BD_CLIENT_URL  = "https://clientbp.ppmainecoonghj.com"
@@ -288,9 +288,9 @@ async def send_all_likes(target_uid, server_name, url):
 def home():
     return jsonify({
         "status": "online",
-        "api": "RISHANT UID PASS LIKE API (OB56)",
+        "api": "H4XAKY0 UID PASS LIKE API (OB56)",
         "token_cache_ttl": f"{TOKEN_CACHE_TTL}s (7 hours)",
-        "channel": "t.me/RishantAPIs",
+        "channel": "t.me/h4xsky0_like_group_2",
         "endpoints": {
             "/like": "?uid=UID&server_name=BD&key=VTX",
             "/reset-cache": "?key=VTX",
@@ -393,7 +393,7 @@ def reset_cache():
     if request.args.get("key") != API_KEY:
         return jsonify({"error": "Invalid key"}), 403
     liked_cache.clear()
-    return jsonify({"message": "Cache cleared", "Channel": "t.me/RishantAPIs"})#RishantAPIs
+    return jsonify({"message": "Cache cleared", "Channel": "t.me/h4xsky0_like_group_2"})#RishantAPIs
 
 
 # ============= ENTRY POINT ==============
