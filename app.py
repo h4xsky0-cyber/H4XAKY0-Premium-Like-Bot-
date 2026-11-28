@@ -301,7 +301,7 @@ def home():
 @app.route('/like', methods=['GET'])
 def handle_requests():
     uid         = request.args.get("uid")
-    server_name = request.args.get("server_name", "").upper()
+    server_name = request.args.get("region", "").upper()
     key         = request.args.get("key")
     client_ip   = request.remote_addr or "unknown"
 
