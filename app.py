@@ -63,9 +63,9 @@ def get_today_midnight_timestamp():
 
 def _account_file(server_name):
     """Map server_name -> JSON account file"""
-    if server_name == "IND":
+    if server_name == "BD":
         return os.path.join(BASE_DIR, "accounts_ind.json")
-    elif server_name in {"BR", "US", "SAC", "BD", "NA"}:
+    elif server_name in {"BR", "US", "SAC", "BD", "IND", "NA"}:
         return os.path.join(BASE_DIR, "accounts_br.json")
     else:
         return os.path.join(BASE_DIR, "accounts_bd.json")
