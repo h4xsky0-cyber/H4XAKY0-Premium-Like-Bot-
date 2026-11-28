@@ -292,8 +292,8 @@ def home():
         "token_cache_ttl": f"{TOKEN_CACHE_TTL}s (7 hours)",
         "channel": "t.me/h4xsky0_like_group_2",
         "endpoints": {
-            "/like": "?uid=UID&server_name=BD&key=VTX",
-            "/reset-cache": "?key=VTX",
+            "/like": "?uid=UID&server_name=BD&key=H4XSKY0",
+            "/reset-cache": "?key=H4XSKY0",
         },
     })
 
